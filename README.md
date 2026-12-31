@@ -16,11 +16,17 @@ Hi, I'm **M Mahmud Hasan Rabby**. I enjoy building practical software, solving a
 
 <img src="assets/developer-workflow.svg" alt="Build, test and improve" width="100%" />
 
+## 💻 Languages
+
+<img src="assets/language-logos.svg" alt="Python, C, C++, Java, JavaScript, 8086 Assembly, HTML5, CSS3 and SQL (with language logos or generic symbols)" width="100%" />
+
+**Python · C · C++ · Java · JavaScript · 8086 Assembly · HTML5 · CSS3 · SQL**
+
 ## 🛠️ Technical toolkit
 
 | Focus area | Technologies |
 | :--- | :--- |
-| Programming | `Python` · `C++` · `8086 Assembly` |
+| Problem solving | `Data structures` · `Algorithms` |
 | Web development | `HTML` · `CSS` · `JavaScript` · `Flask` |
 | Database | `MySQL` · `MariaDB` · `SQL` |
 | Networking | `Cisco Packet Tracer` · `VLAN` · `OSPF` · `RIP` · `ACL` · `NAT` |

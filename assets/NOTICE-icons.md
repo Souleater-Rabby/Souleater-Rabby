@@ -1,0 +1,1 @@
+Technology icons: Devicon (MIT; see LICENSE-devicon.txt), https://github.com/devicons/devicon. XAMPP and Cisco icons: Simple Icons (CC0 1.0), https://github.com/simple-icons/simple-icons. Brand marks belong to their respective owners and do not imply endorsement. The project, link, and algorithm symbols are custom vector illustrations.

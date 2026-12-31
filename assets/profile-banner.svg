@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-labelledby="title desc">
+<title id="title">M Mahmud Hasan Rabby | CSE student and developer</title>
+<desc id="desc">Dark navy and purple developer banner with animated signals travelling through a computer network.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0a1428"/><stop offset="1" stop-color="#28164a"/></linearGradient>
+  <linearGradient id="accent"><stop stop-color="#38e2d0"/><stop offset="1" stop-color="#bca6ff"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#7257c9" stop-opacity=".34"/><stop offset="1" stop-color="#7257c9" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse"><path d="M26 0H0V26" fill="none" stroke="#b9c4ff" stroke-opacity=".075"/></pattern>
+  <clipPath id="clip"><rect width="960" height="270" rx="22"/></clipPath>
+</defs>
+<style>
+.signal{animation:signal 3.8s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.s2{animation-delay:.9s}.s3{animation-delay:1.8s}
+.flow{stroke-dasharray:14 12;animation:travel 3.5s linear infinite}
+.cursor{animation:blink 1.5s steps(2,start) infinite}
+@keyframes signal{0%,100%{opacity:.6;transform:scale(.85)}50%{opacity:1;transform:scale(1.2)}}
+@keyframes travel{to{stroke-dashoffset:-104}}
+@keyframes blink{to{visibility:hidden}}
+@media(prefers-reduced-motion:reduce){.signal,.flow,.cursor{animation:none}}
+</style>
+<g clip-path="url(#clip)">
+  <rect width="960" height="270" rx="22" fill="url(#bg)"/>
+  <rect width="960" height="270" fill="url(#grid)"/>
+  <circle cx="788" cy="130" r="185" fill="url(#halo)"/>
+  <rect x="0" y="0" width="8" height="270" fill="url(#accent)"/>
+  <rect x="44" y="31" width="211" height="27" rx="13.5" fill="#132f40" stroke="#2d827d"/>
+  <circle class="signal" cx="59" cy="44.5" r="4.2" fill="#54edc2"/>
+  <text x="72" y="49" fill="#93f5dd" font-family="Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1.5">DEVELOPER PORTFOLIO</text>
+  <text x="44" y="112" font-family="Arial, sans-serif" font-weight="700" font-size="43" fill="#f3f5ff">M Mahmud Hasan</text>
+  <text x="44" y="159" font-family="Arial, sans-serif" font-weight="700" font-size="48" fill="url(#accent)">Rabby</text>
+  <rect class="cursor" x="195" y="125" width="5" height="34" rx="2" fill="#77f7e6"/>
+  <text x="46" y="194" font-family="Arial, sans-serif" font-size="18" fill="#e0e4ff">CSE Student  ·  Aspiring Software Developer</text>
+  <text x="46" y="222" font-family="Arial, sans-serif" font-size="14.5" fill="#b5bedf">Backend development  /  Problem solving  /  Networking</text>
+  <path d="M46 244H537" stroke="#394064" stroke-width="1"/>
+  <text x="46" y="258" font-family="monospace" font-size="10.5" fill="#a1aaca" letter-spacing="1">DHAKA, BANGLADESH  •  BUILD / LEARN / IMPROVE</text>
+  <g fill="none" stroke="#606fb0" stroke-width="1.5" opacity=".85">
+    <path d="M757 135H666V66H625"/><path d="M757 135H841V52H901"/><path d="M757 135H870V206H916"/><path d="M757 135H674V213H625"/>
+    <path d="M674 135H625M841 135H926"/>
+  </g>
+  <g class="flow" fill="none" stroke="url(#accent)" stroke-width="2.4" stroke-linecap="round">
+    <path d="M757 135H666V66H625"/><path d="M757 135H841V52H901"/><path d="M757 135H870V206H916"/><path d="M757 135H674V213H625"/>
+  </g>
+  <g fill="#122333" stroke="#94a8f8" stroke-width="1.5">
+    <rect x="592" y="45" width="65" height="42" rx="10"/><rect x="867" y="31" width="65" height="42" rx="10"/>
+    <rect x="884" y="185" width="65" height="42" rx="10"/><rect x="591" y="192" width="65" height="42" rx="10"/>
+  </g>
+  <g font-family="monospace" font-size="15" font-weight="bold" text-anchor="middle" fill="#d8e5ff">
+    <text x="624" y="71">&lt;/&gt;</text><text x="899" y="57">SQL</text>
+    <text x="916" y="211">NET</text><text x="623" y="218">C++</text>
+  </g>
+  <g fill="#162945" stroke="#9b87f6" stroke-width="1.5"><rect x="707" y="89" width="100" height="92" rx="18"/><rect x="717" y="99" width="80" height="72" rx="12" fill="#121b37" stroke="#48718d"/></g>
+  <path d="M741 122L730 135L741 148M773 122L784 135L773 148M764 117L750 153" fill="none" stroke="#7bfce3" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#5cf5d8"><circle class="signal" cx="666" cy="135" r="4"/><circle class="signal s2" cx="841" cy="135" r="4"/><circle class="signal s3" cx="870" cy="206" r="4"/></g>
+</g></svg>
